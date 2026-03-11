@@ -120,6 +120,7 @@ Archivo que inicializa la aplicación de React.
 
 ## 📌 Tecnologías utilizadas
 
+*JavaScript
 * React
 * Vite
 * Material UI
